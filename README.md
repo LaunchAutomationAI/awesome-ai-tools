@@ -53,6 +53,7 @@
 | Monetize a custom GPT | [Authflow](https://authflow.ai) |
 | Research and sell products online | [EverBee](https://www.everbee.io/?via=christopher-porter) or [Printify](https://try.printify.com/mhf23rn5orq2) |
 | Build an app or website with AI | [Lovable](https://lovablelabs.pxf.io/3kzOJd) or [10Web](https://10web.io/?_from=chris35) |
+| Build a small-business website with AI | [InstantSite](https://tryinstantsite.com/) |
 | Automate a workflow | [Make.com](https://www.make.com/en/register?pc=viralwave) |
 | Extract structured public web data | [CoreClaw](https://coreclaw.com?fpr=chris69&fp_sid=aitools) or [Apify](https://www.apify.com?fpr=p2hrc6) |
 | Monitor websites and feeds | [RSS.app](https://rss.app?fpr=chris90) |
